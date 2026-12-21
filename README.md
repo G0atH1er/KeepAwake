@@ -58,3 +58,4 @@ Settings are stored in `%APPDATA%\KeepAwake\settings.txt`. The **About** tab has
 - Schedules only work while the app is running (including in the tray), so enable **Start with Windows** if you rely on them.
 - The app uses the Windows `SetThreadExecutionState` API. Closing the app, or stopping the timer, restores normal sleep behavior immediately.
 - The exe is not code-signed, so Windows SmartScreen may show an "unknown publisher" warning the first time.
+- (made with the help of Claude)
