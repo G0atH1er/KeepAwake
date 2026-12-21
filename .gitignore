@@ -1,0 +1,15 @@
+# Build output
+*.exe
+*.pdb
+*.dll
+bin/
+obj/
+
+# Release bundles
+*.zip
+
+# Editor / OS files
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
